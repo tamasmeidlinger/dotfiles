@@ -52,7 +52,7 @@ alias themet="zsh ~/tools/theme-switcher/tamasm/tamasm.sh && reload-theme && sou
 alias csgit="leaf ~/markdowns/cheat-sheets/git.md"
 alias csdocker="leaf ~/markdowns/cheat-sheets/docker.md"
 alias cssql="leaf ~/markdowns/cheat-sheets/sql.md"
-alias cspy="leaf ~/markdowns/cheat-sheets/python.md"
+alias cspy="leaf ~/markdowns/cheat-sheets/python/python-basics.md"
 # Fastfetch
 alias ff="clear && fastfetch"
 # Terminal Effects
@@ -61,6 +61,8 @@ alias eff="uv run --project ~/code/terminal-effects python ~/code/terminal-effec
 alias brewf="brew formulae 2>/dev/null | fzf"
 alias brewc="brew casks 2>/dev/null | fzf"
 alias brewl="brew list | fzf"
+alias ta="tmux attach -t"
+alias tks="tmux kill-session -t"
 
 brewinf() {
   local package
@@ -82,6 +84,15 @@ brewins() {
       } | sort -u | fzf
   ) || return
   brew install "$package"
+}
+
+h() {
+  if (( $# > 1)); then
+    echo "Only one argument allowed"
+    return 1
+  fi
+
+  "$@" -h | fzf
 }
 
 
