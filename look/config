@@ -10,7 +10,7 @@ file_scan_roots=
 file_scan_extra_roots=
 file_scan_depth=1
 file_scan_limit=500
-file_exclude_paths=
+file_exclude_paths=/Users
 ignored_patterns_sample=
 # File ignore patterns. Gitignore-style path globs: *, **, ?, [abc].
 # Format: ignored_patterns_<group>=Pattern1|Pattern2|Pattern3
@@ -42,9 +42,9 @@ ui_font_green=0.81
 ui_font_blue=0.73
 ui_font_opacity=1.00
 ui_border_thickness=2.02
-ui_border_red=0.47
-ui_border_green=0.66
-ui_border_blue=0.84
+ui_border_red=0.70
+ui_border_green=0.71
+ui_border_blue=0.86
 ui_border_opacity=0.71
 
 # Running apps switcher: none, top, right, bottom
@@ -103,3 +103,6 @@ ollama_host=http://localhost:11434
 ollama_model=qwen3.5:4b
 pomo_sessions=focus:30:,break:5:Short%20Break,focus:30:Review,break:5:Short%20Break,focus:30:Wrap%20Up,break:15:Long%20Break
 pomo_timer_style=modern
+
+# Added by look update
+translate_languages=vi,en,ja
