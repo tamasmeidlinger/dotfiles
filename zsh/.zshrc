@@ -35,7 +35,8 @@ source "$ZSH/oh-my-zsh.sh"
 # ==============================
 
 alias fzf="fzf -m"
-alias ls="eza -1 --icons always"
+# alias ls="eza -1 --icons always"
+alias ls="eza --icons always"
 alias lsd="eza -lh1 --icons always"
 alias lst="eza --icons never -T -L"
 alias v="nvim"
