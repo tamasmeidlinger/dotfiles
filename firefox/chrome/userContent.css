@@ -1,0 +1,5 @@
+@-moz-document domain("roadmap.sh") {
+  html {
+    filter: brightness(0.75) !important;
+  }
+}

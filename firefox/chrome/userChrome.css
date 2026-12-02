@@ -8,7 +8,8 @@
 
 /* Active tab text color */
 label.tab-text.tab-label[selected] {
-  color: #c2beaa;
+  /* color: #c2beaa; */
+  color: #b2b6dc;
 }
 
 /* Bookmarks text color */
