@@ -62,7 +62,11 @@ alias brewf="brew formulae 2>/dev/null | fzf"
 alias brewc="brew casks 2>/dev/null | fzf"
 alias brewl="brew list | fzf"
 alias ta="tmux attach -t"
+alias tls="tmux ls"
+alias tns="tmux new -s"
 alias tks="tmux kill-session -t"
+alias tnw="tmux new-window -an"
+alias tmw="tmux move-window -bt"
 
 brewinf() {
   local package
