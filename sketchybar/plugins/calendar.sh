@@ -1,3 +1,3 @@
 #!/bin/bash
 
-sketchybar --set $NAME label="$(date +"[ %b %-d - %a ]")"
+sketchybar --set $NAME label="$(date +"%b %-d - %a")"
