@@ -100,6 +100,11 @@ h() {
   "$@" -h | fzf
 }
 
+joinp() {
+    tmux join-pane -s :"$1" -t :"$2"
+    tmux select-layout even-horizontal
+}
+
 
 # ==============================
 # FZF
